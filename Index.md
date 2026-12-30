@@ -7,5 +7,6 @@ All solved problems organized by pattern/category.
 - [Odd Even Linked List](./LeetCode/Medium/Odd%20Even%20Linked%20List) - *Medium*
 
 ## array
+- [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
 - [Max Consecutive Ones](./LeetCode/Easy/Max%20Consecutive%20Ones) - *Easy*
 - [Search in Rotated Sorted Array II](./LeetCode/Medium/Search%20in%20Rotated%20Sorted%20Array%20II) - *Medium*
