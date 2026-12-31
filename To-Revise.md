@@ -6,3 +6,4 @@ Check these off as you review them!
 - [ ] **Max Consecutive Ones** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Max%20Consecutive%20Ones)
 - [ ] **Rotate Array** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Rotate%20Array)
 - [ ] **Missing Number** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Missing%20Number)
+- [ ] **Move Zeroes** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Move%20Zeroes)
