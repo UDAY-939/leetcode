@@ -7,6 +7,7 @@ All solved problems organized by pattern/category.
 - [Odd Even Linked List](./LeetCode/Medium/Odd%20Even%20Linked%20List) - *Medium*
 
 ## array
+- [Move Zeroes](./LeetCode/Easy/Move%20Zeroes) - *Easy*
 - [Missing Number](./LeetCode/Easy/Missing%20Number) - *Easy*
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
 - [Max Consecutive Ones](./LeetCode/Easy/Max%20Consecutive%20Ones) - *Easy*
