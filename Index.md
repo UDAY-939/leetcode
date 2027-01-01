@@ -13,3 +13,6 @@ All solved problems organized by pattern/category.
 - [Rotate Array](./LeetCode/Medium/Rotate%20Array) - *Medium*
 - [Max Consecutive Ones](./LeetCode/Easy/Max%20Consecutive%20Ones) - *Easy*
 - [Search in Rotated Sorted Array II](./LeetCode/Medium/Search%20in%20Rotated%20Sorted%20Array%20II) - *Medium*
+
+## Arrays & Hashing
+- [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
