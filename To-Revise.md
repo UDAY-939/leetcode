@@ -8,3 +8,4 @@ Check these off as you review them!
 - [ ] **Missing Number** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Missing%20Number)
 - [ ] **Move Zeroes** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Move%20Zeroes)
 - [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
+- [ ] **Majority Element** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Majority%20Element)
